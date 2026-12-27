@@ -43,6 +43,15 @@ The robot uses motor control and distance sensing to navigate automatically.
 
 Arduino-based obstacle avoidance robot.
 
+## 📊 Project Presentation
+
+MARK-I-V2-Obstacle-Avoiding-Robot-Presentation.pptx
+
+## 📸 Project Gallery
+
+MARK-I-V2-Front-View.png
+Arduino UNO Obstacle-Avoiding Robot Diagram.png
+
 ## 👨‍💻 Developer
 
 Abineshwaran GD
